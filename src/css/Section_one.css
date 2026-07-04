@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.head2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 8% 5%;
+}
+.head2 .image{
+    position: relative;
+    width: 50%;
+    height: 550px;
+    border-radius: 12px;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.image .surgical{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    width: 200px;
+    height: 50px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+}
+.surgical h2{
+    font-size: 0.9rem;
+    color: black;
+    font-weight: 500;
+}
+.head2 .contenti {
+    width: 45%;
+    height: 500px;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    flex-direction: column;
+}
+.contenti h3{
+    color: black;
+    font-weight: 500;
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+.contenti p{
+    font-size: 1rem;
+    color: #827A7A;
+    line-height: 26px;
+}
+hr{
+    color: #EDEDF6;
+}
+/* ================= Laptop ================= */
+
+@media (max-width:1200px){
+
+    .head2{
+        padding:6% 5%;
+    }
+
+    .head2 .image{
+        height:500px;
+    }
+
+    .head2 .contenti{
+        height:auto;
+    }
+
+}
+
+/* ================= Tablet ================= */
+
+@media (max-width:992px){
+
+    .head2{
+        flex-direction:column;
+        padding:50px 5%;
+        gap:40px;
+    }
+
+    .head2 .image{
+        width:100%;
+        height:450px;
+    }
+
+    .head2 .contenti{
+        width:100%;
+        height:auto;
+    }
+
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width:768px){
+
+    .head2{
+        padding:40px 20px;
+        gap:30px;
+    }
+
+    .head2 .image{
+        width:100%;
+        height:350px;
+    }
+
+    .image .surgical{
+        width:180px;
+        height:45px;
+        padding:15px;
+        gap:15px;
+        left:15px;
+        bottom:15px;
+    }
+
+    .surgical h2{
+        font-size:14px;
+    }
+
+    .contenti h3{
+        font-size:1.1rem;
+        margin-bottom:15px;
+    }
+
+    .contenti p{
+        font-size:15px;
+        line-height:24px;
+    }
+
+}
+
+/* ================= Small Mobile ================= */
+
+@media (max-width:480px){
+
+    .head2 .image{
+        height:280px;
+    }
+
+    .image .surgical{
+        width:160px;
+        height:40px;
+        padding:12px;
+    }
+
+    .surgical h2{
+        font-size:12px;
+    }
+
+    .contenti h3{
+        font-size:1rem;
+    }
+
+    .contenti p{
+        font-size:14px;
+        line-height:22px;
+    }
+
+}

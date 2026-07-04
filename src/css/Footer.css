@@ -1,0 +1,223 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= Footer ================= */
+
+.f_w {
+    width: 100%;
+    background: #0085C0;
+}
+
+.f_s {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 100px 8%;
+    flex-wrap: wrap;
+}
+
+.footer {
+    flex: 1;
+    min-width: 260px;
+}
+
+.footer img {
+    width: 150px;
+    height: 130px;
+    object-fit: contain;
+    margin-top: -15%;
+}
+
+.footer h3 {
+    color: #fff;
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer h4 {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.footer p {
+    color: #fff;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Address */
+
+.footer_li {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer_li li {
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Contact */
+
+.footer_li_main {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.footer_icon {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+    font-size: 16px;
+}
+
+.footer_icon svg {
+    color: #fff;
+    flex-shrink: 0;
+}
+
+/* Facebook Icon */
+
+.facebook_icon {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #d8f3ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+.facebook_icon:hover {
+    background: #1877F2;
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+
+/* Divider */
+
+hr {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+/* Bottom Footer */
+
+.end_footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    gap: 20px;
+}
+
+.end_footer p {
+    color: #fff;
+    font-size: 15px;
+}
+
+.f_list {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.f_list li {
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.f_list li:hover {
+    color: #d8f3ff;
+}
+
+/* ================= Tablet ================= */
+
+@media (max-width: 992px) {
+
+    .f_s {
+        gap: 35px;
+    }
+
+    .footer {
+        min-width: 45%;
+    }
+
+    .end_footer {
+        flex-wrap: wrap;
+    }
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width: 768px) {
+
+    .f_s {
+        flex-direction: column;
+        gap: 35px;
+          padding-top: 100px;
+    }
+
+    .footer {
+        width: 100%;
+    }
+
+    .footer img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .footer h3 {
+        font-size: 1.35rem;
+    }
+
+    .footer h4 {
+        font-size: 1rem;
+    }
+
+    .footer p,
+    .footer_li li,
+    .footer_icon {
+        font-size: 15px;
+    }
+
+    .facebook_icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .end_footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .f_list {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}

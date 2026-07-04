@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.head1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 260px;
+    padding: 5px 5%;
+    gap: 30px;
+    background-color: #0272A5;
+}
+.support{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+.support .contentr{
+    width: 320px;
+}
+.support .contentr h2{
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+}
+.support .text{
+    width: 650px;
+}
+.support .contentr p{
+    font-size: 1.2rem;
+    color: white;
+    line-height: 30px;
+    
+}
+/* ================= Laptop ================= */
+
+@media (max-width:1200px){
+
+    .head1{
+        padding:20px 5%;
+    }
+
+    .support .contentr{
+        width:280px;
+    }
+
+    .support .text{
+        width:500px;
+    }
+
+}
+
+/* ================= Tablet ================= */
+
+@media (max-width:992px){
+
+    .head1{
+        flex-direction:column;
+        justify-content:center;
+        align-items:flex-start;
+        height:auto;
+        padding:50px 5%;
+        gap:30px;
+    }
+
+    .support{
+        width:100%;
+    }
+
+    .support .contentr{
+        width:100%;
+    }
+
+    .support .text{
+        width:100%;
+    }
+
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width:768px){
+
+    .head1{
+        padding:40px 20px;
+        gap:25px;
+    }
+
+    .support{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:20px;
+    }
+
+    .support .contentr{
+        width:100%;
+    }
+
+    .support .contentr h2{
+        font-size:1.5rem;
+    }
+
+    .support .contentr p{
+        font-size:1rem;
+        line-height:26px;
+    }
+
+    .support .text{
+        width:100%;
+    }
+
+}
+
+/* ================= Small Mobile ================= */
+
+@media (max-width:480px){
+
+    .head1{
+        padding:30px 15px;
+    }
+
+    .support .contentr h2{
+        font-size:1.3rem;
+    }
+
+    .support .contentr p{
+        font-size:15px;
+        line-height:24px;
+    }
+
+}

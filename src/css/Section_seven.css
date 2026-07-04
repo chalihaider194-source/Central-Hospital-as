@@ -1,0 +1,161 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= Section Seven ================= */
+
+.head8{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 40px 8%;
+    margin-top: 7%;
+    height: 430px;
+    background-color: #0085C0;
+    flex-wrap: wrap;
+}
+
+.must{
+    flex: 1;
+    min-width: 300px;
+}
+
+.must h4{
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.must h1{
+    font-size: 2.8rem;
+    line-height: 1.3;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+.must .btttn{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.btttn button{
+    padding: 14px 32px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: transparent;
+    border: 2px solid #40A4D0;
+    border-radius: 50px;
+    color: #fff;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.btttn button:first-child{
+    background: #fff;
+    color: #0085C0;
+    border-color: #fff;
+}
+
+.btttn button:first-child:hover{
+    background: transparent;
+    color: #fff;
+}
+
+.btttn button:last-child:hover{
+    background: #fff;
+    color: #0085C0;
+    border-color: #fff;
+}
+
+/* ================= Image ================= */
+
+.building{
+    flex: 1;
+    min-width: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: -11%;
+}
+
+.building img{
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* ================= Tablet ================= */
+
+@media (max-width:992px){
+
+    .head8{
+        gap: 30px;
+        padding: 35px 6%;
+    }
+
+    .must h1{
+        font-size: 2.3rem;
+    }
+
+    .building{
+        margin-top: 0;
+    }
+
+    .building img{
+        max-width: 420px;
+    }
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width:768px){
+
+    .head8{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+        margin-top: 50px;
+        height: 129vh;
+    }
+
+    .must{
+        min-width: 100%;
+    }
+
+    .must h4{
+        font-size: 1rem;
+    }
+
+    .must h1{
+        font-size: 2rem;
+    }
+
+    .must .btttn{
+        justify-content: center;
+    }
+
+    .btttn button{
+        width: 180px;
+    }
+
+    .building{
+        width: 100%;
+        height: 100vh;
+    }
+
+    .building img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}

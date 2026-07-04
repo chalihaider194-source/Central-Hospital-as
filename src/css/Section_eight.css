@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head9{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 8%;
+    gap: 30px;
+}
+.head9 p{
+    font-size: 1.1rem;
+    color: #7A8082;
+    line-height: 27px;
+    margin-bottom: 25px;
+}
+.head9 p a{
+    color: #0085C0;
+    text-decoration: none;
+    transition: all 0.5s ease-in-out;
+}
+.head9  p a:hover{
+    color: #292970;
+}
+
+/* ================= Laptop ================= */
+
+@media (max-width:1200px){
+
+    .head9{
+        padding:30px 6%;
+        gap:25px;
+    }
+
+}
+
+/* ================= Tablet ================= */
+
+@media (max-width:992px){
+
+    .head9{
+        flex-direction:column;
+        align-items:flex-start;
+        padding:30px 5%;
+        gap:20px;
+    }
+
+}
+
+/* ================= Mobile ================= */
+
+@media (max-width:768px){
+
+    .head9{
+        flex-direction:column;
+        align-items:flex-start;
+        padding:25px 20px;
+        gap:18px;
+    }
+
+    .head9 p{
+        font-size:15px;
+        line-height:24px;
+        margin-bottom:15px;
+    }
+
+}
+
+/* ================= Small Mobile ================= */
+
+@media (max-width:480px){
+
+    .head9{
+        padding:20px 15px;
+    }
+
+    .head9 p{
+        font-size:14px;
+        line-height:22px;
+    }
+
+}
