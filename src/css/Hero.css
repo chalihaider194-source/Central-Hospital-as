@@ -177,6 +177,7 @@
     }
     .patient-card .contents{
         display: flex;
+        flex-wrap: wrap;
         gap: 25px;
     }
     .box{
@@ -213,7 +214,9 @@
 /* ================= Small Mobile ================= */
 
 @media (max-width:480px){
-
+    .patient-card .contents{
+        flex-wrap: wrap;
+    }
     .heading h1{
         font-size:26px;
     }
